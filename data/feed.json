@@ -8,8 +8,8 @@
   "settle": 3797.1,
   "iv": 25.86,
   "dte": 50,
-  "sd_day": 63.6,
-  "sd_day_src": "OG2Z6",
+  "sd_day": 43.9,
+  "sd_day_src": "G2WZ6",
   "stats": {
    "iv": {
     "mp": 3885,
@@ -136,9 +136,9 @@
      }
     ],
     "flow": {
-     "dc": 117,
-     "dp": 153,
-     "side": "put"
+     "dc": 87,
+     "dp": 77,
+     "side": "call"
     },
     "builds": [
      {
@@ -283,66 +283,66 @@
    {
     "name": "Asia",
     "hours": "05:00-14:00",
-    "sd": 34.7
+    "sd": 23.9
    },
    {
     "name": "London",
     "hours": "14:00-19:00",
-    "sd": 26.2
+    "sd": 18.1
    },
    {
     "name": "New York",
     "hours": "19:00-04:00",
-    "sd": 46.4
+    "sd": 32.1
    }
   ],
   "vol_card": {
    "rr": -1.01,
    "bf": 0.71,
-   "ts": 1.17,
+   "ts": 0.81,
    "flags": [
-    "sd_up"
+    "sd_down"
    ]
   },
-  "touch_days": 48,
+  "touch_days": 49,
   "touch": {
    "1": {
     "card": 32,
     "theory": 32,
-    "hit": 32,
-    "sides": 96
+    "hit": 33,
+    "sides": 98
    },
    "2": {
     "card": 7,
     "theory": 5,
     "hit": 9,
-    "sides": 96
+    "sides": 98
    },
    "0.5": {
     "card": 60,
     "theory": 62,
-    "hit": 61,
-    "sides": 96
+    "hit": 63,
+    "sides": 98
    },
    "0.68": {
     "card": 49,
     "theory": 50,
-    "hit": 54,
-    "sides": 96
+    "hit": 56,
+    "sides": 98
    }
   },
   "last_window": {
-   "settle_day": "2026-12-07",
-   "window_end": "2026-12-08",
-   "sd_day": 53.3,
-   "up_sd": 0.78,
-   "dn_sd": 0.06,
-   "range_sd": 0.84,
-   "close_sd": 0.23,
-   "first_1sd": "none",
+   "settle_day": "2026-12-08",
+   "window_end": "2026-12-09",
+   "sd_day": 43.9,
+   "up_sd": 1.02,
+   "dn_sd": 0.83,
+   "range_sd": 1.85,
+   "close_sd": 0.11,
+   "first_1sd": "up",
    "touched": {
     "1": [
-     false,
+     true,
      false
     ],
     "2": [
@@ -351,20 +351,20 @@
     ],
     "0.5": [
      true,
-     false
+     true
     ],
     "0.68": [
      true,
-     false
+     true
     ]
    }
   },
   "vol": {
    "iv": 25.86,
    "iv_chg": -0.72,
-   "short": "OG2Z6",
-   "iv_short": 37.12,
-   "term": 11.26
+   "short": "G2WZ6",
+   "iv_short": 28.18,
+   "term": 2.32
   },
   "hist": [
    {
@@ -465,7 +465,7 @@
    {
     "d": "2026-12-08",
     "iv": 25.86,
-    "sd": 63.6
+    "sd": 43.9
    }
   ]
  }
