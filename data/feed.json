@@ -301,7 +301,8 @@
    "bf": 0.57,
    "ts": 0.9,
    "flags": [
-    "sd_down"
+    "sd_down",
+    "realized_high"
    ]
   },
   "touch_days": 56,
