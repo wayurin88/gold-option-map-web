@@ -8,8 +8,8 @@
   "settle": 3635.9,
   "iv": 24.63,
   "dte": 37,
-  "sd_day": 43.2,
-  "sd_day_src": "OGF7",
+  "sd_day": 43.7,
+  "sd_day_src": "G4TZ6",
   "stats": {
    "iv": {
     "mp": 3850,
@@ -283,23 +283,23 @@
    {
     "name": "Asia",
     "hours": "05:00-14:00",
-    "sd": 23.5
+    "sd": 23.8
    },
    {
     "name": "London",
     "hours": "14:00-19:00",
-    "sd": 17.8
+    "sd": 18
    },
    {
     "name": "New York",
     "hours": "19:00-04:00",
-    "sd": 31.5
+    "sd": 31.9
    }
   ],
   "vol_card": {
    "rr": -1.72,
    "bf": 0.61,
-   "ts": 0.88,
+   "ts": 0.89,
    "flags": [
     "none"
    ]
@@ -362,9 +362,9 @@
   "vol": {
    "iv": 24.63,
    "iv_chg": 0.31,
-   "short": null,
-   "iv_short": null,
-   "term": null
+   "short": "G4TZ6",
+   "iv_short": 29.31,
+   "term": 4.68
   },
   "hist": [
    {
@@ -465,7 +465,7 @@
    {
     "d": "2026-12-21",
     "iv": 24.63,
-    "sd": 43.2
+    "sd": 43.7
    }
   ]
  }
