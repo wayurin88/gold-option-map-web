@@ -4,6 +4,172 @@
  "underlying": "OGG7",
  "expiration": "2027-01-26",
  "today": {
+  "date": "2026-12-29",
+  "settle": 3564.2,
+  "iv": 24.25,
+  "dte": 29,
+  "sd_day": 47,
+  "sd_day_src": "OG2F7",
+  "stats": {
+   "iv": {
+    "mp": 3820,
+    "pcr": 0.5153,
+    "tc": 134266,
+    "tp": 69187,
+    "hasPrev": true,
+    "callWalls": [
+     {
+      "strike": 4000,
+      "oi": 6592,
+      "d": 578,
+      "rank": 1
+     },
+     {
+      "strike": 3900,
+      "oi": 5169,
+      "d": 95,
+      "rank": 2
+     },
+     {
+      "strike": 3600,
+      "oi": 4394,
+      "d": 46,
+      "rank": 3
+     }
+    ],
+    "putWalls": [
+     {
+      "strike": 3500,
+      "oi": 4391,
+      "d": -16,
+      "rank": 1
+     },
+     {
+      "strike": 3100,
+      "oi": 2533,
+      "d": -13,
+      "rank": 2
+     },
+     {
+      "strike": 3150,
+      "oi": 2154,
+      "d": 10,
+      "rank": 3
+     }
+    ],
+    "flow": {
+     "dc": 97,
+     "dp": 241,
+     "side": "put"
+    },
+    "builds": [
+     {
+      "k": 4000,
+      "side": "call",
+      "d": 578,
+      "size": 100
+     },
+     {
+      "k": 3775,
+      "side": "call",
+      "d": 508,
+      "size": 88
+     },
+     {
+      "k": 3425,
+      "side": "put",
+      "d": 428,
+      "size": 74
+     },
+     {
+      "k": 3400,
+      "side": "put",
+      "d": -206,
+      "size": 36
+     }
+    ]
+   },
+   "straddle": {
+    "mp": 3820,
+    "pcr": 0.5153,
+    "tc": 134266,
+    "tp": 69187,
+    "hasPrev": true,
+    "callWalls": [
+     {
+      "strike": 4000,
+      "oi": 6592,
+      "d": 578,
+      "rank": 1
+     },
+     {
+      "strike": 3900,
+      "oi": 5169,
+      "d": 95,
+      "rank": 2
+     },
+     {
+      "strike": 3600,
+      "oi": 4394,
+      "d": 46,
+      "rank": 3
+     }
+    ],
+    "putWalls": [
+     {
+      "strike": 3500,
+      "oi": 4391,
+      "d": -16,
+      "rank": 1
+     },
+     {
+      "strike": 3100,
+      "oi": 2533,
+      "d": -13,
+      "rank": 2
+     },
+     {
+      "strike": 3150,
+      "oi": 2154,
+      "d": 10,
+      "rank": 3
+     }
+    ],
+    "flow": {
+     "dc": 100,
+     "dp": 227,
+     "side": "put"
+    },
+    "builds": [
+     {
+      "k": 4000,
+      "side": "call",
+      "d": 578,
+      "size": 100
+     },
+     {
+      "k": 3775,
+      "side": "call",
+      "d": 508,
+      "size": 88
+     },
+     {
+      "k": 3425,
+      "side": "put",
+      "d": 428,
+      "size": 74
+     },
+     {
+      "k": 3400,
+      "side": "put",
+      "d": -206,
+      "size": 36
+     }
+    ]
+   }
+  }
+ },
+ "prev": {
   "date": "2026-12-28",
   "settle": 3603.2,
   "iv": 23.89,
@@ -16,189 +182,23 @@
     "pcr": 0.5249,
     "tc": 130732,
     "tp": 68626,
-    "hasPrev": true,
-    "callWalls": [
-     {
-      "strike": 4000,
-      "oi": 6014,
-      "d": 163,
-      "rank": 1
-     },
-     {
-      "strike": 3900,
-      "oi": 5074,
-      "d": 43,
-      "rank": 2
-     },
-     {
-      "strike": 4100,
-      "oi": 2821,
-      "d": -213,
-      "rank": 3
-     }
-    ],
-    "putWalls": [
-     {
-      "strike": 3500,
-      "oi": 4407,
-      "d": -614,
-      "rank": 1
-     },
-     {
-      "strike": 3150,
-      "oi": 2144,
-      "d": 0,
-      "rank": 2
-     },
-     {
-      "strike": 3550,
-      "oi": 2129,
-      "d": 6,
-      "rank": 3
-     }
-    ],
-    "flow": {
-     "dc": 163,
-     "dp": 89,
-     "side": "call"
-    },
-    "builds": [
-     {
-      "k": 3500,
-      "side": "put",
-      "d": -614,
-      "size": 100
-     },
-     {
-      "k": 3400,
-      "side": "put",
-      "d": 352,
-      "size": 57
-     },
-     {
-      "k": 3875,
-      "side": "call",
-      "d": 319,
-      "size": 52
-     },
-     {
-      "k": 3420,
-      "side": "put",
-      "d": 291,
-      "size": 47
-     }
-    ]
-   },
-   "straddle": {
-    "mp": 3830,
-    "pcr": 0.5249,
-    "tc": 130732,
-    "tp": 68626,
-    "hasPrev": true,
-    "callWalls": [
-     {
-      "strike": 4000,
-      "oi": 6014,
-      "d": 163,
-      "rank": 1
-     },
-     {
-      "strike": 3900,
-      "oi": 5074,
-      "d": 43,
-      "rank": 2
-     },
-     {
-      "strike": 4100,
-      "oi": 2821,
-      "d": -213,
-      "rank": 3
-     }
-    ],
-    "putWalls": [
-     {
-      "strike": 3500,
-      "oi": 4407,
-      "d": -614,
-      "rank": 1
-     },
-     {
-      "strike": 3150,
-      "oi": 2144,
-      "d": 0,
-      "rank": 2
-     },
-     {
-      "strike": 3550,
-      "oi": 2129,
-      "d": 6,
-      "rank": 3
-     }
-    ],
-    "flow": {
-     "dc": 104,
-     "dp": 95,
-     "side": "call"
-    },
-    "builds": [
-     {
-      "k": 3500,
-      "side": "put",
-      "d": -614,
-      "size": 100
-     },
-     {
-      "k": 3400,
-      "side": "put",
-      "d": 352,
-      "size": 57
-     },
-     {
-      "k": 3875,
-      "side": "call",
-      "d": 319,
-      "size": 52
-     },
-     {
-      "k": 3420,
-      "side": "put",
-      "d": 291,
-      "size": 47
-     }
-    ]
-   }
-  }
- },
- "prev": {
-  "date": "2026-12-24",
-  "settle": 3646.7,
-  "iv": 23.14,
-  "dte": 34,
-  "sd_day": 31.6,
-  "sd_day_src": "OGF7",
-  "stats": {
-   "iv": {
-    "mp": 3840,
-    "pcr": 0.5176,
-    "tc": 129329,
-    "tp": 66942,
     "hasPrev": false,
     "callWalls": [
      {
       "strike": 4000,
-      "oi": 5851,
+      "oi": 6014,
       "d": null,
       "rank": 1
      },
      {
       "strike": 3900,
-      "oi": 5031,
+      "oi": 5074,
       "d": null,
       "rank": 2
      },
      {
       "strike": 4100,
-      "oi": 3034,
+      "oi": 2821,
       "d": null,
       "rank": 3
      }
@@ -206,7 +206,7 @@
     "putWalls": [
      {
       "strike": 3500,
-      "oi": 5021,
+      "oi": 4407,
       "d": null,
       "rank": 1
      },
@@ -218,7 +218,7 @@
      },
      {
       "strike": 3550,
-      "oi": 2123,
+      "oi": 2129,
       "d": null,
       "rank": 3
      }
@@ -227,27 +227,27 @@
     "builds": []
    },
    "straddle": {
-    "mp": 3840,
-    "pcr": 0.5176,
-    "tc": 129329,
-    "tp": 66942,
+    "mp": 3830,
+    "pcr": 0.5249,
+    "tc": 130732,
+    "tp": 68626,
     "hasPrev": false,
     "callWalls": [
      {
       "strike": 4000,
-      "oi": 5851,
+      "oi": 6014,
       "d": null,
       "rank": 1
      },
      {
       "strike": 3900,
-      "oi": 5031,
+      "oi": 5074,
       "d": null,
       "rank": 2
      },
      {
       "strike": 4100,
-      "oi": 3034,
+      "oi": 2821,
       "d": null,
       "rank": 3
      }
@@ -255,7 +255,7 @@
     "putWalls": [
      {
       "strike": 3500,
-      "oi": 5021,
+      "oi": 4407,
       "d": null,
       "rank": 1
      },
@@ -267,7 +267,7 @@
      },
      {
       "strike": 3550,
-      "oi": 2123,
+      "oi": 2129,
       "d": null,
       "rank": 3
      }
@@ -278,72 +278,72 @@
   }
  },
  "extras": {
-  "card_day": "2026-12-28",
+  "card_day": "2026-12-29",
   "sessions": [
    {
     "name": "Asia",
     "hours": "05:00-14:00",
-    "sd": 21.5
+    "sd": 25.6
    },
    {
     "name": "London",
     "hours": "14:00-19:00",
-    "sd": 16.3
+    "sd": 19.4
    },
    {
     "name": "New York",
     "hours": "19:00-04:00",
-    "sd": 28.8
+    "sd": 34.3
    }
   ],
   "vol_card": {
-   "rr": -1.21,
-   "bf": 0.51,
-   "ts": 0.83,
+   "rr": -1.55,
+   "bf": 0.56,
+   "ts": 0.98,
    "flags": [
     "sd_up"
    ]
   },
-  "touch_days": 60,
+  "touch_days": 61,
   "touch": {
    "1": {
     "card": 32,
     "theory": 32,
-    "hit": 41,
-    "sides": 120
+    "hit": 42,
+    "sides": 122
    },
    "2": {
     "card": 7,
     "theory": 5,
     "hit": 11,
-    "sides": 120
+    "sides": 122
    },
    "0.5": {
     "card": 60,
     "theory": 62,
-    "hit": 76,
-    "sides": 120
+    "hit": 78,
+    "sides": 122
    },
    "0.68": {
     "card": 49,
     "theory": 50,
-    "hit": 66,
-    "sides": 120
+    "hit": 68,
+    "sides": 122
    }
   },
   "last_window": {
-   "settle_day": "2026-12-23",
-   "window_end": "2026-12-24",
-   "sd_day": 34.5,
-   "up_sd": 1.3,
-   "dn_sd": 0.05,
-   "range_sd": 1.35,
-   "close_sd": 0.8,
-   "first_1sd": "up",
+   "settle_day": "2026-12-28",
+   "window_end": "2026-12-29",
+   "sd_day": 39.5,
+   "up_sd": 0.88,
+   "dn_sd": 1.08,
+   "range_sd": 1.95,
+   "close_sd": -0.98,
+   "first_1sd": "down",
    "touched": {
     "1": [
-     true,
-     false
+     false,
+     true
     ],
     "2": [
      false,
@@ -351,27 +351,22 @@
     ],
     "0.5": [
      true,
-     false
+     true
     ],
     "0.68": [
      true,
-     false
+     true
     ]
    }
   },
   "vol": {
-   "iv": 23.89,
-   "iv_chg": 0.58,
-   "short": "G5TZ6",
-   "iv_short": 26.65,
-   "term": 2.76
+   "iv": 24.25,
+   "iv_chg": 0.2,
+   "short": null,
+   "iv_short": null,
+   "term": null
   },
   "hist": [
-   {
-    "d": "2026-11-30",
-    "iv": 25.79,
-    "sd": 51.2
-   },
    {
     "d": "2026-12-01",
     "iv": 25.35,
@@ -466,6 +461,11 @@
     "d": "2026-12-28",
     "iv": 23.89,
     "sd": 39.5
+   },
+   {
+    "d": "2026-12-29",
+    "iv": 24.25,
+    "sd": 47
    }
   ]
  }
