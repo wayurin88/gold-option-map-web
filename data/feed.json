@@ -304,45 +304,45 @@
     "sd_up"
    ]
   },
-  "touch_days": 62,
+  "touch_days": 63,
   "touch": {
    "1": {
     "card": 32,
     "theory": 32,
-    "hit": 42,
-    "sides": 124
+    "hit": 43,
+    "sides": 126
    },
    "2": {
     "card": 7,
     "theory": 5,
     "hit": 11,
-    "sides": 124
+    "sides": 126
    },
    "0.5": {
     "card": 60,
     "theory": 62,
-    "hit": 79,
-    "sides": 124
+    "hit": 80,
+    "sides": 126
    },
    "0.68": {
     "card": 49,
     "theory": 50,
-    "hit": 69,
-    "sides": 124
+    "hit": 70,
+    "sides": 126
    }
   },
   "last_window": {
-   "settle_day": "2026-12-29",
-   "window_end": "2026-12-30",
-   "sd_day": 40.7,
-   "up_sd": 0.46,
-   "dn_sd": 0.97,
-   "range_sd": 1.43,
-   "close_sd": -0.74,
-   "first_1sd": "none",
+   "settle_day": "2026-12-30",
+   "window_end": "2026-12-31",
+   "sd_day": 44.5,
+   "up_sd": 1.63,
+   "dn_sd": 0.32,
+   "range_sd": 1.95,
+   "close_sd": 1.39,
+   "first_1sd": "up",
    "touched": {
     "1": [
-     false,
+     true,
      false
     ],
     "2": [
@@ -350,12 +350,12 @@
      false
     ],
     "0.5": [
-     false,
-     true
+     true,
+     false
     ],
     "0.68": [
-     false,
-     true
+     true,
+     false
     ]
    }
   },
